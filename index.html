@@ -64,6 +64,7 @@ h2{font-size:clamp(28px,3.8vw,54px);line-height:1.06;font-weight:800;letter-spac
 .chip.dark span{color:var(--ink)}
 .logos{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px}
 .logos .chip img{height:32px;max-width:190px;object-fit:contain}
+.logos .chip img.flockwise-logo{width:180px;height:76px;max-width:180px;padding:4px;background:#fff;border-radius:6px;object-fit:cover}
 .logos .product-chip{min-height:94px;padding:8px 12px}
 .logos .product-chip img{height:76px;max-width:170px}
 .logos .product-chip .masar-logo{width:76px;height:76px;max-width:76px;background:#fff}
@@ -167,10 +168,12 @@ h2{font-size:clamp(28px,3.8vw,54px);line-height:1.06;font-weight:800;letter-spac
     <a class="chip" href="https://www.oracle.com" target="_blank" rel="noopener">
       <img src="https://upload.wikimedia.org/wikipedia/commons/5/50/Oracle_logo.svg" alt="Oracle" onerror="this.onerror=null;this.src='https://logo.clearbit.com/oracle.com'">
     </a>
+    <span class="chip"><img src="sap.png" alt="SAP"></span>
     <a class="chip" href="https://www.bigdutchman.com/en/homepage/" target="_blank" rel="noopener">
       <img src="bigdutchman-logo.svg" alt="Big Dutchman"></a>
-    <span class="chip"><img src="rasheed-erp-logo.png" alt="Rasheed ERP"></span>
-    <span class="chip"><img src="paula-logo.png" alt="Paula — Predict. Optimize. Grow."></span>
+    <span class="chip"><img src="fancom.webp" alt="Fancom"></span>
+    <span class="chip"><img class="flockwise-logo" src="flock-wise.jpeg" alt="Flock Wise"></span>
+    
     <span class="chip product-chip"><img src="broiler-placement-planner-logo.png" alt="Broiler Placement Planner"></span>
     <span class="chip product-chip"><img class="masar-logo" src="masar-app-icon.png" alt="Masar"></span>
     <span class="xl">▦ Excel Era</span>
@@ -186,10 +189,10 @@ h2{font-size:clamp(28px,3.8vw,54px);line-height:1.06;font-weight:800;letter-spac
   <p class="lead">Every stage solved the bottleneck of the one before it — and exposed the next.</p>
   <div class="tl">
     <div class="step on"><div class="dot">📋</div><b>Excel Era</b><i>Manual data entry</i></div>
-    <div class="step on"><div class="dot">🏛️</div><b>Oracle Adopted</b><i>No poultry schema</i></div>
+    <div class="step on"><div class="dot">🏛️</div><b>ERP Adoption</b><i>No poultry schema</i></div>
     <div class="step on"><div class="dot">🛠️</div><b>Custom Build</b><i>Tables &amp; screens</i></div>
     <div class="step on"><div class="dot">🤖</div><b>AI Attempt v1</b><i>Unreliable output</i></div>
-    <div class="step on"><div class="dot">📡</div><b>Live Sensors</b><i>Big Dutchman</i></div>
+    <div class="step on"><div class="dot">📡</div><b>Live Sensors</b><i>Big Dutchman & Fancom</i></div>
     <div class="step on"><div class="dot">🚀</div><b>Poultry Platform</b><i>Modules &amp; AI</i></div>
   </div>
   <div class="statrow">
@@ -232,10 +235,10 @@ h2{font-size:clamp(28px,3.8vw,54px);line-height:1.06;font-weight:800;letter-spac
     </div>
     <div>
       <div class="kicker">Era 02 · The Enterprise Leap</div>
-      <h2>We Adopted <span class="grad-gold">Oracle</span> — and Hit a Wall</h2>
-      <p class="lead">Oracle gave us a rock-solid enterprise backbone. But Oracle doesn't ship a poultry schema. There was no native model for flocks, cycles, hatchability, or bird-level events.</p>
+      <h2>We Adopted <span class="grad-gold">Oracle & SAP</span> — and Hit a Wall</h2>
+      <p class="lead">Oracle and SAP gave us a rock-solid enterprise backbone. But it doesn't ship a poultry schema. There was no native model for flocks, cycles, hatchability, or bird-level events.</p>
       <div class="flow">
-        <span class="node">🗄️ Oracle Core</span><span class="arr">➜</span>
+        <span class="node">🗄️ General Scope</span><span class="arr">➜</span>
         <span class="node">❓ No flock entity</span><span class="arr">➜</span>
         <span class="node">❓ No hatchery logic</span><span class="arr">➜</span>
         <span class="node">⚠️ Excel still filling the gaps</span>
@@ -245,6 +248,7 @@ h2{font-size:clamp(28px,3.8vw,54px);line-height:1.06;font-weight:800;letter-spac
         <a class="chip" href="https://www.oracle.com" target="_blank" rel="noopener">
           <img src="https://upload.wikimedia.org/wikipedia/commons/5/50/Oracle_logo.svg" alt="Oracle" onerror="this.onerror=null;this.src='https://logo.clearbit.com/oracle.com'">
           </a>
+        <span class="chip"><img src="sap.png" alt="SAP"></span>
       </div>
     </div>
   </div>
@@ -254,7 +258,7 @@ h2{font-size:clamp(28px,3.8vw,54px);line-height:1.06;font-weight:800;letter-spac
 <section class="slide" data-name="Custom Oracle">
   <div class="grain"></div>
   <div class="kicker">Era 03 · The Heavy Lift</div>
-  <h2>Building the Poultry Schema <span class="grad-green">Inside Oracle</span></h2>
+  <h2>Building the Poultry Schema <span class="grad-green">Inside Oracle & SAP</span></h2>
   <p class="lead">Instead of giving up, we engineered it: custom tables, custom screens, custom data-collection flows — so daily field data finally flowed into one governed enterprise system.</p>
   <div class="cols" style="margin-top:12px">
     <div>
@@ -301,12 +305,13 @@ h2{font-size:clamp(28px,3.8vw,54px);line-height:1.06;font-weight:800;letter-spac
   <div class="cols">
     <div>
       <div class="kicker">Era 05 · The Game Changer</div>
-      <h2>Partnership with <span class="grad-gold">Big Dutchman</span></h2>
+      <h2>Adding the Sensors of <span class="grad-gold">Big Dutchman & Fancom</span></h2>
       <p class="lead">We partnered with the world leader in poultry equipment to tap their sensor solutions — streaming continuous, real-time environmental data straight into our models.</p>
       <div class="logos">
         <a class="chip" href="https://www.bigdutchman.com/en/homepage/" target="_blank" rel="noopener">
           <img src="bigdutchman-logo.svg" alt="Big Dutchman">
           </a>
+        <span class="chip"><img src="fancom.webp" alt="Fancom"></span>
       </div>
       <div class="sensorgrid" style="grid-template-columns:1fr 1fr">
         <div class="sensor"><div class="lbl"><span class="pulse"></span>Live · Humidity</div><div class="val"><span id="s-hum">64.2</span><span class="unit"> %RH</span></div></div>
@@ -335,15 +340,9 @@ h2{font-size:clamp(28px,3.8vw,54px);line-height:1.06;font-weight:800;letter-spac
     <div>
       <div class="kicker">Era 06 · The Fusion</div>
       <h2>The <span class="grad-green">360° Performance View</span></h2>
-      <p class="lead">Big Dutchman sensors stream the environment; our Oracle-built operational data captures the biology. Together they reveal both <b>strengths</b> and <b>constraints</b> of every flock.</p>
+      <p class="lead">Big Dutchman sensors stream the environment; our ERP built operational data captures the biology. Together they reveal both <b>strengths</b> and <b>constraints</b> of every flock.</p>
       <div class="logos">
-        <a class="chip" href="https://paula.datalentech.com/" target="_blank" rel="noopener noreferrer" aria-label="Open Paula website">
-          <img src="paula-logo.png" alt="Paula — Predict. Optimize. Grow.">
-          <span>Harvest</span>
-        </a>
-        <a class="chip" href="https://dev.slaughterhouse.datalentech.com/" target="_blank" rel="noopener noreferrer" aria-label="Open Slaughterhouse website">
-          <img src="paula-logo.png" alt="Paula — Predict. Optimize. Grow.">
-          <span>Slaughterhouse</span>
+        
         </a>
       </div>
       <div class="cards" style="grid-template-columns:1fr 1fr">
@@ -365,7 +364,7 @@ h2{font-size:clamp(28px,3.8vw,54px);line-height:1.06;font-weight:800;letter-spac
 <section class="slide" data-name="The Platform">
   <div class="grain"></div>
   <div class="kicker">Today · The New Endeavor</div>
-  <h2>Skip the Oracle Customization — <span class="grad-gold">Start Poultry-Native</span></h2>
+  <h2>Skip the ERP Customization — <span class="grad-gold">Start Poultry-Native</span></h2>
   <p class="lead">We lived the long road so our customers don't have to. Instead of buying a generic ERP and spending years bending it into shape, we build the <b>ready-made poultry modules</b> that let companies jump straight to AI excellence.</p>
   <div class="modgrid">
     <div class="mod">
